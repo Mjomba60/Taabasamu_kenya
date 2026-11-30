@@ -8,7 +8,7 @@ import { FacebookIcon, InstagramIcon, LinkedInIcon, MediumIcon, TwitterIcon } fr
 import { donate_assist_txt, homeherodata, homeprogramsstats, promotext, Stats, user_testimonials } from './componentdata/homehero'
 import Slider from "react-slick";
 import { ChangeEvent, FormEvent, UIEvent, useEffect, useState } from "react";
-import QRCode from "react-qr-code";
+// import QRCode from "react-qr-code";
 import { EmailIcon, EmailShareButton, FacebookIcon as FacebookShareIcon, FacebookShareButton, LinkedinIcon, LinkedinShareButton, WhatsappIcon, WhatsappShareButton } from "react-share";
 import { ClientOnly } from "remix-utils/client-only";
 import { assistivetext } from "./componentdata/donations";
@@ -612,9 +612,9 @@ export function DonateQrCode() {
             </div>
 
             <div className="mainqrcodeconatiner">
-                <ClientOnly>
+                {/* <ClientOnly>
                     {() => <QRCode value={qr_url} size={250} />}
-                </ClientOnly>
+                </ClientOnly> */}
             </div>
 
             <button className="buttonmain">Proceed to donate</button>
