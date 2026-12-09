@@ -698,7 +698,7 @@ body {
         display: flex;
         flex-direction: row;
         gap: 1.4em;
-        overflow-x: auto;
+        overflow-x: hidden;
         width: 95%;
         align-self: center;
         padding: 1em 2em;
