@@ -611,11 +611,11 @@ export function DonateQrCode() {
                 </LinkedinShareButton>
             </div>
 
-            <div className="mainqrcodeconatiner">
-                {/* <ClientOnly>
+            {/* <div className="mainqrcodeconatiner">
+                <ClientOnly>
                     {() => <QRCode value={qr_url} size={250} />}
-                </ClientOnly> */}
-            </div>
+                </ClientOnly>
+            </div> */}
 
             <button className="buttonmain">Proceed to donate</button>
 
