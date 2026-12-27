@@ -15,7 +15,7 @@ import { CustomErrorBoundaryComponent, DonateQrCode, Footer, HamburgerMenu, Head
 import { useEffect } from "react";
 
 export const links: LinksFunction = () => [
-  { rel: 'icon', href: 'taabasamu_emblem.ico' },
+  { rel: 'icon', href: 'favicon.ico' },
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
   {
     rel: "preconnect",
